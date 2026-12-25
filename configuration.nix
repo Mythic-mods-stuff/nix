@@ -9,6 +9,7 @@
   imports =
     [
       ./hardware-configuration.nix
+      ./modules/nixos/packages
     ];
 
   boot.loader.systemd-boot.enable = true;
@@ -51,11 +52,6 @@
   };
 
   nixpkgs.config.allowUnfree = true;
-
-  environment.systemPackages = with pkgs; [
-    neovim
-    git
-  ];
 
   system.stateVersion = "26.11";
 
