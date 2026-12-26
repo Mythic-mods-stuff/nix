@@ -1,4 +1,4 @@
-{ config, pkgs, ... }:
+{ config, pkgs, inputs, ... }:
 
 {
   nix.settings.experimental-features = [
@@ -9,7 +9,23 @@
   imports = [
       ./hardware-configuration.nix
       ../../modules/nixos/packages
+
+      inputs.home-manager.nixosModules.home-manager
     ];
+
+  home-manager = {
+    useGlobalPkgs = true;
+    useUserPackages = true;
+
+    users.user = {
+      imports = [
+      inputs.nixvim.homeModules.nixvim
+      ../../modules/home/neovim
+      ];
+      
+      home.stateVersion = "26.11";
+    };
+  };
 
   boot.loader.systemd-boot.enable = true;
   boot.loader.efi.canTouchEfiVariables = true;
