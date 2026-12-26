@@ -7,5 +7,6 @@
     ./navigation.nix
     ./file-explorer.nix
     ./dashboard.nix
+    ./completion.nix
   ];
 }
