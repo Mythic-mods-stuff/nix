@@ -15,7 +15,7 @@
           auto_show_delay_ms = 300;
         };
       };
-      
+
       sources = {
         default = [
           "lsp"
