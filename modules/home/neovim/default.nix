@@ -1,5 +1,4 @@
 { ... }:
-
 {
   imports = [
     ./core.nix
@@ -8,5 +7,6 @@
     ./file-explorer.nix
     ./dashboard.nix
     ./completion.nix
+    ./lsp.nix
   ];
 }
