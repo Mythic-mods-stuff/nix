@@ -6,10 +6,9 @@
     "flakes"
   ];
 
-  imports =
-    [
+  imports = [
       ./hardware-configuration.nix
-      ./modules/nixos/packages
+      ../../modules/nixos/packages
     ];
 
   boot.loader.systemd-boot.enable = true;
@@ -17,7 +16,7 @@
 
   boot.kernelPackages = pkgs.linuxPackages_latest;
 
-  networking.hostName = "nixos"; # Define your hostname.
+  networking.hostName = "laptop";
 
   networking.networkmanager.enable = true;
 
