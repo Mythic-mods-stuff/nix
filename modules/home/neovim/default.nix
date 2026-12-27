@@ -13,5 +13,6 @@
     ./diagnostics.nix
     ./snippets.nix
     ./git.nix
+    ./editing.nix
   ];
 }
