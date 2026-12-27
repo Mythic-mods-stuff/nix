@@ -1,4 +1,9 @@
-{ config, pkgs, inputs, ... }:
+{
+  config,
+  pkgs,
+  inputs,
+  ...
+}:
 
 {
   nix.settings.experimental-features = [
@@ -7,11 +12,11 @@
   ];
 
   imports = [
-      ./hardware-configuration.nix
-      ../../modules/nixos/packages
+    ./hardware-configuration.nix
+    ../../modules/nixos/packages
 
-      inputs.home-manager.nixosModules.home-manager
-    ];
+    inputs.home-manager.nixosModules.home-manager
+  ];
 
   home-manager = {
     useGlobalPkgs = true;
@@ -19,10 +24,10 @@
 
     users.user = {
       imports = [
-      inputs.nixvim.homeModules.nixvim
-      ../../modules/home/neovim
+        inputs.nixvim.homeModules.nixvim
+        ../../modules/home/neovim
       ];
-      
+
       home.stateVersion = "26.11";
     };
   };
@@ -62,8 +67,11 @@
   users.users."user" = {
     isNormalUser = true;
     description = "user";
-    extraGroups = [ "networkmanager" "wheel" ];
-    packages = with pkgs; [];
+    extraGroups = [
+      "networkmanager"
+      "wheel"
+    ];
+    packages = with pkgs; [ ];
   };
 
   nixpkgs.config.allowUnfree = true;

@@ -12,5 +12,6 @@
     ./formatting.nix
     ./diagnostics.nix
     ./snippets.nix
+    ./git.nix
   ];
 }

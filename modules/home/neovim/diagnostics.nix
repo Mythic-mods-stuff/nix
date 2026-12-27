@@ -1,6 +1,6 @@
 { ... }:
 {
-  programs.nixvim.diagnostics.settings = {
+  programs.nixvim.diagnostic.settings = {
     virtual_text = true;
     signs = true;
     underline = true;
