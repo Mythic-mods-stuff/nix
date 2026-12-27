@@ -8,5 +8,9 @@
     ./dashboard.nix
     ./completion.nix
     ./lsp.nix
+    ./treesitter.nix
+    ./formatting.nix
+    ./diagnostics.nix
+    ./snippets.nix
   ];
 }
