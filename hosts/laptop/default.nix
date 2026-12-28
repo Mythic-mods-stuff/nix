@@ -4,7 +4,6 @@
   inputs,
   ...
 }:
-
 {
   nix.settings.experimental-features = [
     "nix-command"
@@ -14,7 +13,7 @@
   imports = [
     ./hardware-configuration.nix
     ../../modules/nixos/packages
-
+    ../../modules/nixos/desktop/hyprland
     inputs.home-manager.nixosModules.home-manager
   ];
 
@@ -26,6 +25,7 @@
       imports = [
         inputs.nixvim.homeModules.nixvim
         ../../modules/home/neovim
+        ../../modules/home/hyprland
       ];
 
       home.stateVersion = "26.11";
