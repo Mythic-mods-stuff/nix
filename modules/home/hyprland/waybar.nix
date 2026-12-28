@@ -82,12 +82,12 @@
       window#waybar {
         background: rgba(30, 30, 46, 0.96);
         color: #cdd6f4;
-        border-bottom: 1px solid #4547a;
+        border-bottom: 1px solid #45475a;
       }
 
       #workspaces button {
         padding: 0 10px;
-        color: a6adc8;
+        color: #a6adc8;
         border-radius: 8px;
       }
 
@@ -110,7 +110,7 @@
       #tray {
         padding: 0 10px;
         margin: 4px 2px;
-        background: #313244
+        background: #313244;
         border-radius: 8px;
       }
 

@@ -4,7 +4,7 @@
     ./settings.nix
     ./terminal.nix
     ./rofi.nix
-    ./wybar.nix
+    ./waybar.nix
   ];
 
   wayland.windowManager.hyprland = {
