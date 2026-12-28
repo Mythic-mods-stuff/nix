@@ -14,5 +14,6 @@
     ./snippets.nix
     ./git.nix
     ./editing.nix
+    ./ui.nix
   ];
 }

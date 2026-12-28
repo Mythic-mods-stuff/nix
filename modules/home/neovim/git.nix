@@ -1,4 +1,3 @@
-
 { ... }:
 
 {
@@ -27,7 +26,6 @@
     };
 
     keymaps = [
-      # Gitsigns
       {
         mode = "n";
         key = "<leader>hp";
@@ -47,13 +45,19 @@
         options.desc = "Previous Git hunk";
       }
       {
-        mode = [ "n" "v" ];
+        mode = [
+          "n"
+          "v"
+        ];
         key = "<leader>hs";
         action = "<cmd>Gitsigns stage_hunk<CR>";
         options.desc = "Stage Git hunk";
       }
       {
-        mode = [ "n" "v" ];
+        mode = [
+          "n"
+          "v"
+        ];
         key = "<leader>hr";
         action = "<cmd>Gitsigns reset_hunk<CR>";
         options.desc = "Reset Git hunk";
@@ -65,7 +69,6 @@
         options.desc = "Undo stage hunk";
       }
 
-      # Diffview
       {
         mode = "n";
         key = "<leader>gd";
@@ -85,7 +88,6 @@
         options.desc = "Close Git diff";
       }
 
-      # Telescope Git pickers
       {
         mode = "n";
         key = "<leader>gs";
