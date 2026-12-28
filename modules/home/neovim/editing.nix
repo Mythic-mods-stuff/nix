@@ -34,11 +34,23 @@
 
       settings = {
         indent.char = "│";
+        scope.enabled = true;
+      };
+    };
 
-        scope = {
-          enabled = true;
-          show_start = false;
-          show_end = false;
+    mini-indentscope = {
+      enable = true;
+
+      settings = {
+        symbol = "│";
+
+        draw.delay = 50;
+
+        options = {
+          border = "both";
+          indent_at_cursor = true;
+          n_lines = 10000;
+          try_as_border = true;
         };
       };
     };
