@@ -71,6 +71,7 @@ in
 
       bind = [
         (mkBind "mod .. ' + Return'" "hl.dsp.exec_cmd('kitty')")
+        (mkBind "mod .. ' + Space'" "hl.dsp.exec_cmd('rofi -show drun')")
 
         (mkBind "mod .. ' + Q'" "hl.dsp.window.close()")
         (mkBind "mod .. ' + F'" "hl.dsp.window.fullscreen()")

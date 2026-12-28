@@ -1,0 +1,54 @@
+* {
+    bg: #1e1e2e;
+    bg-alt: #3132244;
+    fg: #cdd6f4;
+    accent: #cba6f7;
+
+    background-color: @bg;
+    text-color: @fg;
+
+    font: "monospace 11";
+}
+
+window {
+    width: 40%;
+    border: 2px;
+    border-color: @accent;
+    border-radius: 12px;
+    padding: 16px;
+}
+
+mainbox {
+    spacing: 10px;
+}
+
+inputbar {
+    children: [prompt, entry];
+    background-color: @bg-alt;
+    border-radius: 8px;
+    padding: 10px;
+}
+
+listview {
+    columns: 1;
+    lines: 8;
+    spacing: 5px;
+}
+
+element {
+    padding: 8px;
+    border-radius: 6px;
+}
+
+element selected {
+    background-color: @accent;
+    text-color: @bg;
+}
+
+element-icon {
+    size: 22px;
+}
+
+element-text {
+    text-color: inherit;
+}
