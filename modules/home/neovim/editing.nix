@@ -33,8 +33,11 @@
       enable = true;
 
       settings = {
-        indent.char = "│";
-        scope.enabled = true;
+        indent = {
+          char = "│";
+          highlight = "IblIndent";
+        };
+        scope.enabled = false;
       };
     };
 
