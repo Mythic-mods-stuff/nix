@@ -1,5 +1,4 @@
 {
-  config,
   pkgs,
   inputs,
   ...
@@ -14,6 +13,8 @@
     ./hardware-configuration.nix
     ../../modules/nixos/packages
     ../../modules/nixos/desktop/hyprland
+    ../../modules/nixos/desktop/portals
+    ../../modules/nixos/desktop/audio
     inputs.home-manager.nixosModules.home-manager
   ];
 
@@ -71,7 +72,6 @@
       "networkmanager"
       "wheel"
     ];
-    packages = with pkgs; [ ];
   };
 
   nixpkgs.config.allowUnfree = true;

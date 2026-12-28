@@ -87,8 +87,16 @@ in
         (mkBind "mod .. ' + SHIFT + up'" "hl.dsp.window.move({ direction = 'up' })")
         (mkBind "mod .. ' + SHIFT + right'" "hl.dsp.window.move({ direction = 'right'})")
 
+        (mkBind "'XF86AudioRaiseVolume'" "hl.dsp.exec_cmd('wpctl set-volume -l 1.0 @DEFAULT_AUDIO_SINK@ 5%+')")
+        (mkBind "'XF86AudioLowerVolume'" "hl.dsp.exec_cmd('wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-')")
+        (mkBind "'XF86AudioMute'" "hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle')")
+        (mkBind "'XF86AudioMicMute'" "hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle')")
+
+        (mkBind "mod .. ' + SHIFT + A'" "hl.dsp.exec_cmd('pavucontrol')")
+
         (mkMouseBind "mod .. ' + mouse:272'" "hl.dsp.window.drag()")
         (mkMouseBind "mod .. ' + mouse:273'" "hl.dsp.window.resize()")
+
       ]
       ++ workspaceBindings
       ++ moveWindowBindings;

@@ -5,6 +5,8 @@
     ./terminal.nix
     ./rofi.nix
     ./waybar.nix
+    ./notifications.nix
+    ./audio.nix
   ];
 
   wayland.windowManager.hyprland = {
