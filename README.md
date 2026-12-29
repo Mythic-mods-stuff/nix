@@ -30,7 +30,7 @@ The project is also a hands-on exploration of the Nix language, the NixOS module
 | Package source | Nixpkgs unstable |
 | Configuration entry point | Nix Flakes |
 | User configuration | Home Manager, integrated into NixOS |
-| Neovim | Nixvim |
+| Editor | Nixvim |
 | Window manager / compositor | Hyprland |
 | Login manager | SDDM |
 | Theme | Catppuccin Mocha, Mauve accent |
