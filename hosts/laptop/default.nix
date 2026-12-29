@@ -33,6 +33,7 @@
         inputs.catppuccin.homeModules.catppuccin
         ../../modules/home/neovim
         ../../modules/home/hyprland
+        ../../modules/home/quickshell
       ];
 
       home.stateVersion = "26.11";

@@ -5,5 +5,6 @@
     git
     tokei
     ripgrep
+    librewolf
   ];
 }

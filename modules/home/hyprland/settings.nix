@@ -80,12 +80,13 @@ in
 
       bind = [
         (mkBind "mod .. ' + Return'" "hl.dsp.exec_cmd('kitty')")
+        (mkBind "mod .. ' + SHIFT + Return'" "hl.dsp.exec_cmd('librewolf')")
         (mkBind "mod .. ' + Space'" "hl.dsp.exec_cmd('rofi -show drun')")
         (mkBind "mod .. ' + SHIFT + A'" "hl.dsp.exec_cmd('pavucontrol')")
         (mkBind "mod .. ' + E'" "hl.dsp.exec_cmd('thunar')")
         (mkBind "mod .. ' + SHIFT + V'" "hl.dsp.exec_cmd('cliphist-picker')")
-        (mkBind "'Print'" "hl.dsp.exec_cmd('screenshot-select')")
         (mkBind "mod .. ' + L'" "hl.dsp.exec_cmd('hyprlock')")
+        (mkBind "'Print'" "hl.dsp.exec_cmd('screenshot-select')")
 
         (mkBind "mod .. ' + Q'" "hl.dsp.window.close()")
         (mkBind "mod .. ' + F'" "hl.dsp.window.fullscreen()")
