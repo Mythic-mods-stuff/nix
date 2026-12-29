@@ -15,5 +15,7 @@
     ./git.nix
     ./editing.nix
     ./ui.nix
+    ./which-key.nix
+    ./noice.nix
   ];
 }
