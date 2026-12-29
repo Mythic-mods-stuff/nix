@@ -1,5 +1,7 @@
 { lib, ... }:
 let
+  theme = import ../theme/palette.nix;
+
   mkBind = key: action: {
     _args = [
       (lib.generators.mkLuaInline key)
@@ -34,23 +36,30 @@ in
 
       config = {
         general = {
-          gaps_in = 5;
-          gaps_out = 12;
-          border_size = 2;
+          gaps_in = theme.windows.gapsIn;
+          gaps_out = theme.windows.gapsOut;
+          border_size = theme.windows.borderSize;
 
-          "col.active_border" = "#cba6f7";
-          "col.inactive_border" = "#45475a";
+          "col.active_border" = theme.colors.primary;
+          "col.inactive_border" = theme.colors.border;
 
           layout = "dwindle";
         };
 
         decoration = {
-          rounding = 8;
-          active_opacity = 1.0;
-          inactive_opacity = 1.0;
+          rounding = theme.windows.rounding;
+          active_opacity = theme.windows.activeOpacity;
+          inactive_opacity = theme.windows.inactiveOpacity;
 
           shadow.enabled = false;
-          blur.enabled = false;
+          blur = {
+            enabled = theme.blur.enabled;
+            size = theme.blur.size;
+            passes = theme.blur.passes;
+
+            new_optimizations = true;
+            ignore_opacity = true;
+          };
         };
 
         input = {
