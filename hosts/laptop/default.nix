@@ -15,6 +15,11 @@
     ../../modules/nixos/desktop/hyprland
     ../../modules/nixos/desktop/portals
     ../../modules/nixos/desktop/audio
+    ../../modules/nixos/desktop/file-manager
+    ../../modules/nixos/desktop/fonts
+    ../../modules/nixos/desktop/login
+
+    inputs.catppuccin.nixosModules.catppuccin
     inputs.home-manager.nixosModules.home-manager
   ];
 
@@ -25,6 +30,7 @@
     users.user = {
       imports = [
         inputs.nixvim.homeModules.nixvim
+        inputs.catppuccin.homeModules.catppuccin
         ../../modules/home/neovim
         ../../modules/home/hyprland
       ];

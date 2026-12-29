@@ -10,6 +10,11 @@
     };
 
     nixvim.url = "github:nix-community/nixvim";
+
+    catppuccin = {
+      url = "github:catppuccin/nix";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
   outputs =

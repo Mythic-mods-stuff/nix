@@ -7,6 +7,11 @@
     ./waybar.nix
     ./notifications.nix
     ./audio.nix
+    ./wallpaper.nix
+    ./clipboard.nix
+    ./screenshots.nix
+    ./appearance.nix
+    ./lockscreen.nix
   ];
 
   wayland.windowManager.hyprland = {

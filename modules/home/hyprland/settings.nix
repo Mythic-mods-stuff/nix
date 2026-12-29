@@ -72,6 +72,11 @@ in
       bind = [
         (mkBind "mod .. ' + Return'" "hl.dsp.exec_cmd('kitty')")
         (mkBind "mod .. ' + Space'" "hl.dsp.exec_cmd('rofi -show drun')")
+        (mkBind "mod .. ' + SHIFT + A'" "hl.dsp.exec_cmd('pavucontrol')")
+        (mkBind "mod .. ' + E'" "hl.dsp.exec_cmd('thunar')")
+        (mkBind "mod .. ' + SHIFT + V'" "hl.dsp.exec_cmd('cliphist-picker')")
+        (mkBind "'Print'" "hl.dsp.exec_cmd('screenshot-select')")
+        (mkBind "mod .. ' + L'" "hl.dsp.exec_cmd('hyprlock')")
 
         (mkBind "mod .. ' + Q'" "hl.dsp.window.close()")
         (mkBind "mod .. ' + F'" "hl.dsp.window.fullscreen()")
@@ -91,8 +96,6 @@ in
         (mkBind "'XF86AudioLowerVolume'" "hl.dsp.exec_cmd('wpctl set-volume @DEFAULT_AUDIO_SINK@ 5%-')")
         (mkBind "'XF86AudioMute'" "hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SINK@ toggle')")
         (mkBind "'XF86AudioMicMute'" "hl.dsp.exec_cmd('wpctl set-mute @DEFAULT_AUDIO_SOURCE@ toggle')")
-
-        (mkBind "mod .. ' + SHIFT + A'" "hl.dsp.exec_cmd('pavucontrol')")
 
         (mkMouseBind "mod .. ' + mouse:272'" "hl.dsp.window.drag()")
         (mkMouseBind "mod .. ' + mouse:273'" "hl.dsp.window.resize()")
