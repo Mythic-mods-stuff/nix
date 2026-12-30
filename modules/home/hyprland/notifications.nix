@@ -5,7 +5,7 @@
   ];
 
   services.mako = {
-    enable = true;
+    enable = false;
 
     settings = {
       font = "monospace 10";

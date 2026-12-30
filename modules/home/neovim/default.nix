@@ -17,5 +17,6 @@
     ./ui.nix
     ./which-key.nix
     ./noice.nix
+    ./yanky.nix
   ];
 }

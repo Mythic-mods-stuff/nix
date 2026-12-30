@@ -3,6 +3,14 @@ let
   theme = import ../theme/palette.nix;
 
   bar = import ./components/bar.nix {
+    inherit theme status;
+  };
+
+  status = import ./components/status.nix {
+    inherit theme;
+  };
+
+  notifications = import ./components/notifications.nix {
     inherit theme;
   };
 
@@ -13,15 +21,25 @@ let
     import Quickshell
     import Quickshell.Hyprland
     import Quickshell.Bluetooth
+    import Quickshell.Networking
+    import Quickshell.Services.Pipewire
+    import Quickshell.Services.UPower
+    import Quickshell.Services.Notifications
     import QtQuick
+    import QtQml.Models
 
     ShellRoot {
+    ${notifications}
     ${bar}
     }
     EOF
   '';
 in
 {
+  home.packages = [
+    pkgs.libnotify
+  ];
+
   programs.quickshell = {
     enable = true;
 

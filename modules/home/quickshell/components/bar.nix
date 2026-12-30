@@ -1,4 +1,4 @@
-{ theme }:
+{ theme, status }:
 ''
   Variants {
     model: Quickshell.screens
@@ -141,64 +141,8 @@
           font.pixelSize: 13
         }
       }
-
-      Item {
-        id: statusIsland
-
-        visible: targetMonitor !== null && targetMonitor.focused
-
-        anchors {
-          right: parent.right
-          rightMargin: 18
-          verticalCenter: parent.verticalCenter
-        }
-
-        width: statusIcons.implicitWidth + 26
-        height: 28
-
-        Rectangle {
-          anchors.fill: parent
-
-          color: "${theme.colors.panel}"
-          opacity: ${toString theme.panels.opacity}
-
-          radius: ${toString theme.panels.opacity}
-
-          border.width: ${toString theme.panels.borderSize}
-          border.color: "${theme.colors.border}"
-        }
-
-        Row {
-          id: statusIcons
-
-          anchors.centerIn: parent
-
-          spacing: 11
-
-          Text {
-            text: "\uF1EB"
-            color: "${theme.colors.primary}"
-            font.family: "Iosevka Term Slab Nerd Font"
-            font.pixelSize: 15
-          }
-
-          Text {
-            text: "\uF240"
-            color: "${theme.colors.primary}"
-            font.family: "Iosevka Term Slab Nerd Font"
-            font.pixelSize: 15
-          }
-
-          Text {
-            visible: Bluetooth.devices.values.length > 0
-
-            text: "\uF293"
-            color: "${theme.colors.primary}"
-            font.family: "Iosevka Term Slab Nerd Font"
-            font.pixelSize: 15
-          }
-        }
-      }
+      
+      ${status}
     }
   }
 ''
