@@ -18,6 +18,7 @@
     ../../modules/nixos/desktop/file-manager
     ../../modules/nixos/desktop/fonts
     ../../modules/nixos/desktop/login
+    ../../modules/nixos/services/upower
 
     inputs.catppuccin.nixosModules.catppuccin
     inputs.home-manager.nixosModules.home-manager
