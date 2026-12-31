@@ -168,14 +168,33 @@
       }
 
       Text {
+        id: notificationBell
+
         visible: notificationHistory.count > 0
+          || notificationServer.doNotDisturb
 
-        text: "\uF0F3"
+        text: notificationServer.doNotDisturb
+          ? "\uF1F7"
+          : "\uF0F3"
 
-        color: "${theme.colors.primary}"
+        color: notificationServer.doNotDisturb
+          ? "${theme.colors.secondary}"
+          : "${theme.colors.primary}"
 
         font.family: "Iosevka Term Slab Nerd Font"
         font.pixelSize: 15
+
+        MouseArea {
+          anchors.fill: parent
+          anchors.margins: -5
+
+          cursorShape: Qt.PointHandCursor
+
+          onClicked: {
+            notificationHistoryWindow.visible = 
+              !notificationHistoryWindow.visible;
+          }
+        }
       }
 
       Text {
