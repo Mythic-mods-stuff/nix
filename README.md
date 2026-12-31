@@ -1,4 +1,4 @@
-# ❄️ NixOS Configuration
+# ❄️ NixOS Configuration (outdated)
 
 A modular, flake-based NixOS configuration using **Nixpkgs unstable**, **Home Manager**, **Nixvim**, **Hyprland**, and **Catppuccin**.
 
